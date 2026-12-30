@@ -1,0 +1,30 @@
+sportybet:
+  region: ng
+  base_url: https://www.sportybet.com/api/ng
+
+apis:
+  football_api_key: ""
+  basketball_api_key: ""
+  football_base_url: https://v3.football.api-sports.io
+  basketball_base_url: https://v1.basketball.api-sports.io
+
+http:
+  timeout_seconds: 10
+  rate_limit_ms: 400
+  max_retries: 2
+
+cache:
+  ttl_minutes: 4320 # 72 hours (3 days) for synced baseline team stats
+
+sync:
+  interval_hours: 72
+  season: 2025
+  football_leagues:
+    - 39  # Premier League
+    - 140 # La Liga
+    - 135 # Serie A
+    - 78  # Bundesliga
+    - 61  # Ligue 1
+
+database:
+  sqlite_path: ./bet_scanner.db

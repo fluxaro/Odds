@@ -1,0 +1,52 @@
+[
+  {
+    "match": {
+      "id": "sb-fb-101",
+      "sport": "football",
+      "league": "Premier League",
+      "is_friendly": false,
+      "home_team": "Arsenal",
+      "away_team": "Chelsea",
+      "kickoff_hours_from_now": 3
+    },
+    "markets": [
+      {"code": "FT_1X2", "selection": "1", "odd": 1.88, "settlement_note": "90m + stoppage"},
+      {"code": "FT_DC", "selection": "1X", "odd": 1.38, "settlement_note": "90m + stoppage"},
+      {"code": "FT_DNB", "selection": "1", "odd": 1.48, "settlement_note": "90m + stoppage"},
+      {"code": "FT_OVER_2_5", "selection": "Over", "line": 2.5, "odd": 1.82, "settlement_note": "90m + stoppage"},
+      {"code": "FT_GG", "selection": "Yes", "odd": 1.72, "settlement_note": "90m + stoppage"}
+    ]
+  },
+  {
+    "match": {
+      "id": "sb-fb-102",
+      "sport": "football",
+      "league": "Ligue 1",
+      "is_friendly": false,
+      "home_team": "Lyon",
+      "away_team": "Monaco",
+      "kickoff_hours_from_now": 5
+    },
+    "markets": [
+      {"code": "FT_OVER_2_5", "selection": "Over", "line": 2.5, "odd": 1.70, "settlement_note": "90m + stoppage"},
+      {"code": "FT_GG", "selection": "Yes", "odd": 1.65, "settlement_note": "90m + stoppage"},
+      {"code": "FT_DC", "selection": "1X", "odd": 1.44, "settlement_note": "90m + stoppage"}
+    ]
+  },
+  {
+    "match": {
+      "id": "sb-bb-201",
+      "sport": "basketball",
+      "league": "NBA",
+      "is_friendly": false,
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Miami Heat",
+      "kickoff_hours_from_now": 4
+    },
+    "markets": [
+      {"code": "BB_WINNER_OT", "selection": "Home", "odd": 1.56, "includes_ot": true, "settlement_note": "Incl. OT"},
+      {"code": "BB_SPREAD_OT", "selection": "Home", "line": -4.5, "odd": 1.86, "includes_ot": true, "settlement_note": "Incl. OT"},
+      {"code": "BB_TOTAL_OT", "selection": "Over", "line": 221.5, "odd": 1.85, "includes_ot": true, "settlement_note": "Incl. OT"}
+    ]
+  }
+]

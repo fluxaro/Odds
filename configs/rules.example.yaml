@@ -1,0 +1,48 @@
+risk:
+  bankroll: 1000.0
+  staking_mode: kelly_fraction # flat_pct or kelly_fraction
+  flat_pct: 1.5
+  kelly_fraction: 0.25
+  max_stake_pct: 3.0
+  daily_stop_loss_pct: 8.0
+  max_bets_per_day: 8
+  min_odds: 1.35
+  max_odds: 3.50
+  max_picks: 5 # 1-10 picks per scan
+
+guards:
+  min_recent_games: 5
+  max_data_age_hours: 2.0
+  skip_friendlies: true
+  key_player_out_penalty: 0.10
+
+football_rules:
+  - name: High-Scoring Over 2.5
+    market: FT_OVER_2_5
+    min_odd: 1.65
+    min_combined_scoring: 2.80
+    min_over25_rate: 0.60
+  - name: Both Teams To Score (GG)
+    market: FT_GG
+    min_odd: 1.60
+    min_btts_rate: 0.60
+    min_team_scoring: 1.20
+  - name: Home Draw No Bet
+    market: FT_DNB
+    min_odd: 1.45
+    min_scoring_diff: 0.55
+  - name: Home or Draw Double Chance
+    market: FT_DC
+    min_odd: 1.35
+    min_scoring_diff: 0.25
+
+basketball_rules:
+  - name: High-Pace Total Points Over (Incl. OT)
+    market: BB_TOTAL_OT
+    min_odd: 1.75
+    min_combined_ppg: 222.0
+    min_pace: 97.5
+  - name: Home Spread (Incl. OT)
+    market: BB_SPREAD_OT
+    min_odd: 1.80
+    min_ppg_diff: 4.5
